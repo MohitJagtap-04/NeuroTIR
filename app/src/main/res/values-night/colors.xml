@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Color Palette -->
+
+    <!-- Backgrounds -->
+    <color name="neuro_bg">#1F2937</color> <!-- Grayish Black -->
+
+    <!-- Brand Purples -->
+    <color name="neuro_purple">#9333EA</color> <!-- Darker Purple -->
+    <color name="neuro_purple_dark">#6B21A8</color> <!-- Even Darker Purple -->
+    <color name="neuro_purple_light">#373042</color>
+
+    <!-- Text -->
+    <color name="text_dark">#F9FAFB</color> <!-- Almost White for high emphasis text -->
+    <color name="text_grey">#9CA3AF</color> <!-- Lighter Grey for medium emphasis text -->
+
+    <!-- Card Specific -->
+    <color name="card_background">#374151</color> <!-- Dark Gray for card backgrounds -->
+    <color name="card_stroke">#4B5563</color> <!-- Slightly lighter gray for card borders -->
+
+    <!-- Utility -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Aliases for backward compatibility or design consistency -->
+    <color name="brand_purple">@color/neuro_purple</color>
+    <color name="brand_text_dark">@color/text_dark</color>
+    <color name="brand_text_light">@color/text_grey</color>
+</resources>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_white"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp">
+
+    <!-- Header Section (Always Visible) -->
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Feb 14, 2026"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/neuro_purple_dark" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/tvADHD"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ADHD: Low"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvASD"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ASD: Low"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvDYS"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="DYS: Low"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Expandable Section (Charts) -->
+    <LinearLayout
+        android:id="@+id/expandableLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="16dp"
+        android:visibility="gone">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Risk Analysis Charts"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- ADHD Chart -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADHD (Focus/Attention)"
+            android:textSize="12sp"
+            android:textColor="@color/text_grey"/>
+        <ProgressBar
+            android:id="@+id/progressADHD"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="10"
+            android:progress="3"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:progressDrawable="@android:drawable/progress_horizontal" />
+
+        <!-- ASD Chart -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ASD (Social/Communication)"
+            android:textSize="12sp"
+            android:textColor="@color/text_grey"/>
+        <ProgressBar
+            android:id="@+id/progressASD"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="10"
+            android:progress="5"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- DYS Chart -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dyslexia (Processing)"
+            android:textSize="12sp"
+            android:textColor="@color/text_grey"/>
+        <ProgressBar
+            android:id="@+id/progressDYS"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="10"
+            android:progress="7"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRecommendation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recommendation text will appear here..."
+            android:textSize="13sp"
+            android:fontStyle="italic"
+            android:textColor="@color/text_grey"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

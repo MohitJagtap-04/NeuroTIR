@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A0B2E">
+
+    <com.example.mindspace.CosmicSandView
+        android:id="@+id/cosmicSandView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="20dp"
+        android:text="Touch to create cosmic sand ✨"
+        android:textColor="@color/white"
+        android:alpha="0.6"
+        android:textSize="18sp" />
+
+</FrameLayout>

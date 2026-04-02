@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+
+    <application
+        android:name=".NeuroTIRApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NeuroTIR"
+        tools:replace="android:allowBackup,android:dataExtractionRules,android:fullBackupContent,android:icon,android:label,android:roundIcon,android:supportsRtl,android:theme">
+
+        <activity
+            android:name="com.example.mindspace.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name="com.example.mindspace.LandingActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.MainActivity" android:exported="false" />
+
+        <activity android:name="com.example.mindspace.LoginActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.SignupActivity" android:exported="false" />
+
+        <activity android:name="com.example.mindspace.AssessmentActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.ReportActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.HistoryActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.ChatActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.MusicActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.CrisisActivity" android:exported="false" />
+
+        <activity android:name="com.example.mindspace.GameMenuActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.MemoryGameActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.SortingGameActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.QuizGameActivity" android:exported="false" />
+
+        <activity android:name="com.example.mindspace.SettingsActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.AboutActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.AdminActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.WeeklyReportActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.BaseGameActivity" android:exported="false" />
+        <activity android:name="com.example.mindspace.ConditionsInfoActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/customBg">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:text="Question X of Y"
+            android:textColor="?attr/customTextColor"
+            android:alpha="0.7"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:text="Category: ADHD"
+            android:textColor="?attr/customTextColor"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:layout_below="@id/tvCounter"
+            android:layout_marginTop="16dp"
+            android:progressDrawable="@android:drawable/progress_horizontal" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="?attr/customCardBg"
+            android:elevation="8dp"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:id="@+id/ivQuestionImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginBottom="16dp"
+                android:scaleType="centerInside"
+                android:visibility="gone"
+                android:contentDescription="Question Image" />
+
+            <TextView
+                android:id="@+id/tvQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Question text goes here..."
+                android:textColor="?attr/customTextColor"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Multiple Choice UI -->
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp">
+
+                <RadioButton
+                    android:id="@+id/rbNever"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Never"
+                    android:textColor="?attr/customTextColor"
+                    android:buttonTint="#FF4081" />
+
+                <RadioButton
+                    android:id="@+id/rbSometimes"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Sometimes"
+                    android:textColor="?attr/customTextColor"
+                    android:buttonTint="#FF4081" />
+
+                <RadioButton
+                    android:id="@+id/rbOften"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Often"
+                    android:textColor="?attr/customTextColor"
+                    android:buttonTint="#FF4081" />
+
+                <RadioButton
+                    android:id="@+id/rbVeryOften"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Very Often"
+                    android:textColor="?attr/customTextColor"
+                    android:buttonTint="#FF4081" />
+            </RadioGroup>
+
+            <!-- Audio/Image Input UI -->
+            <LinearLayout
+                android:id="@+id/inputGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <ImageButton
+                    android:id="@+id/btnPlayAudio"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="#00E5FF"
+                    android:src="@android:drawable/ic_media_play"
+                    android:contentDescription="Play audio question" />
+
+                <EditText
+                    android:id="@+id/etAnswer"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="24dp"
+                    android:background="?attr/customInputBg"
+                    android:hint="Type your answer here..."
+                    android:paddingHorizontal="16dp"
+                    android:textColor="?attr/customTextColor"
+                    android:inputType="text" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/bg_pill"
+            android:backgroundTint="#00E676"
+            android:text="Next Question  →"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <FrameLayout
+        android:id="@+id/loadingOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="?attr/customBg"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="280dp"
+                android:layout_height="280dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_app_loading"
+                android:contentDescription="Loading" />
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:indeterminateTint="#F06292" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Please wait..."
+                android:textColor="?attr/customTextColor"
+                android:textSize="18sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

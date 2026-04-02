@@ -1,0 +1,33 @@
+package com.example.mindspace;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import androidx.appcompat.app.AppCompatActivity;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+import io.realm.Realm;
+
+public class SplashActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_splash);
+
+        // Initialize Realm once at the start of the app
+        Realm.init(this);
+
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
+            FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
+            if (currentUser != null) {
+                // User is signed in, go to MainActivity
+                startActivity(new Intent(SplashActivity.this, MainActivity.class));
+            } else {
+                // Not signed in, go to LandingActivity
+                startActivity(new Intent(SplashActivity.this, LandingActivity.class));
+            }
+            finish();
+        }, 2000);
+    }
+}

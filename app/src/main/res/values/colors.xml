@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pastel UI Palette (Based on Attachment) -->
+    <color name="pastel_pink">#FCE4EC</color>
+    <color name="pastel_blue">#E3F2FD</color>
+    <color name="pastel_purple">#F3E5F5</color>
+    <color name="pastel_yellow">#FFF9C4</color>
+
+    <color name="bg_light_start">#E1F5FE</color> <!-- Light Blue -->
+    <color name="bg_light_center">#F3E5F5</color> <!-- Light Purple -->
+    <color name="bg_light_end">#FCE4EC</color> <!-- Light Pink -->
+
+    <color name="bg_dark_start">#1A0B2E</color>
+    <color name="bg_dark_end">#0F051D</color>
+
+    <color name="primary_pink">#E91E63</color>
+    <color name="accent_teal">#00E5FF</color>
+    <color name="star_yellow">#FFF59D</color>
+
+    <color name="card_dark">#251B33</color>
+    <color name="card_light">#FFFFFF</color>
+
+    <color name="input_bg_dark">#2D243A</color>
+    <color name="input_bg_light">#F5F5F5</color>
+
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_black">#212121</color>
+    <color name="text_grey">#757575</color>
+    <color name="text_grey_dark">#424242</color>
+
+    <!-- Legacy / System Colors (Restored to prevent crashes) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="neuro_purple">#A855F7</color>
+    <color name="neuro_purple_dark">#7E22CE</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E5E7EB</color>
+    <color name="text_dark">#1F2937</color>
+</resources>

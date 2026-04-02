@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NeuroTIR" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">?attr/customBg</item>
+        <item name="android:statusBarColor">?attr/customBgStart</item>
+        <item name="android:windowNoTitle">true</item>
+
+        <!-- Default attribute values (Light Mode) -->
+        <item name="customBg">@drawable/bg_gradient_light</item>
+        <item name="customBgStart">@color/bg_light_start</item>
+        <item name="customCardBg">@color/card_light</item>
+        <item name="customInputBg">@color/input_bg_light</item>
+        <item name="customTextColor">@color/text_black</item>
+        <item name="customTextSecondary">@color/text_grey_dark</item>
+
+        <!-- Toggle Highlighting for Light Mode -->
+        <item name="themeToggleIcon">@drawable/ic_moon</item>
+        <item name="themeToggleIconTint">#4A148C</item> <!-- Deep Purple Moon -->
+        <item name="themeToggleBg">#F3E5F5</item> <!-- Soft Purple Circle -->
+    </style>
+
+    <style name="Theme.NeuroTIR" parent="Base.Theme.NeuroTIR" />
+
+    <attr name="customBg" format="reference|color" />
+    <attr name="customBgStart" format="color" />
+    <attr name="customCardBg" format="color" />
+    <attr name="customInputBg" format="color" />
+    <attr name="customTextColor" format="color" />
+    <attr name="customTextSecondary" format="color" />
+
+    <attr name="themeToggleIcon" format="reference" />
+    <attr name="themeToggleIconTint" format="color" />
+    <attr name="themeToggleBg" format="color" />
+</resources>

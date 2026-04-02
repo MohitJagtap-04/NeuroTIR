@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NeuroTIR" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="customBg">@drawable/bg_gradient_dark</item>
+        <item name="customBgStart">@color/bg_dark_start</item>
+        <item name="customCardBg">@color/card_dark</item>
+        <item name="customInputBg">@color/input_bg_dark</item>
+        <item name="customTextColor">@color/text_white</item>
+        <item name="customTextSecondary">@color/text_grey</item>
+
+        <!-- Toggle Highlighting for Dark Mode -->
+        <item name="themeToggleIcon">@drawable/ic_sun</item>
+        <item name="themeToggleIconTint">#FFEB3B</item> <!-- Bright Yellow Sun -->
+        <item name="themeToggleBg">#311B92</item> <!-- Deep Indigo Circle -->
+    </style>
+</resources>

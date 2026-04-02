@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">NeuroTIR</string>
+
+    <string name="welcome_text">Welcome to NeuroTIR</string>
+    <string name="action_assessment">Start Assessment</string>
+    <string name="action_music">Music Therapy</string>
+    <string name="action_report">My Progress</string>
+
+    <string name="default_web_client_id">776922736945-sue66pv72e21rbapf2v113vkl5m59akb.apps.googleusercontent.com</string>
+
+    <string name="terms_of_service_title">Terms of Service</string>
+    <string name="terms_of_service_content">
+        1. ACCEPTANCE OF TERMS\n
+        By using NeuroTIR, you agree to these terms. If you do not agree, do not use the app.\n\n
+        2. NOT MEDICAL ADVICE\n
+        NeuroTIR is an AI-powered companion for informational and support purposes only. It is NOT a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider.\n\n
+        3. USER CONDUCT\n
+        You agree to use the app responsibly and not for any illegal purposes.\n\n
+        4. LIMITATION OF LIABILITY\n
+        NeuroTIR and its developers are not liable for any decisions made based on AI-generated responses.
+    </string>
+
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_content">
+        1. DATA COLLECTION\n
+        We collect your name, email, and age group to personalize your experience. Chat history is processed by Google Gemini AI.\n\n
+        2. DATA USAGE\n
+        Your data is used to provide the app\'s features, including AI chat, assessments, and progress tracking.\n\n
+        3. THIRD PARTIES\n
+        We use Google Firebase for authentication and database services, and Google Gemini AI for chat. Please refer to their respective privacy policies.\n\n
+        4. SECURITY\n
+        We strive to protect your personal information but cannot guarantee absolute security.
+    </string>
+    <string name="accept_terms">I agree to the Terms of Service and Privacy Policy</string>
+
+    <!-- UI Strings -->
+    <string name="theme_toggle">Theme Toggle</string>
+    <string name="app_logo">App Logo</string>
+    <string name="back">Back</string>
+    <string name="proceed_to_assessment">Proceed to Assessment</string>
+    <string name="neurodiversity_illustration">Neurodiversity Illustration</string>
+
+    <!-- Game Strings -->
+    <string name="emoji_apple">\uD83C\uDF4E</string>
+    <string name="label_fruit">Fruit \uD83C\uDF4E</string>
+    <string name="label_veggie">Veggie \uD83E\uDD66</string>
+    <string name="score_format">Score: %d</string>
+</resources>

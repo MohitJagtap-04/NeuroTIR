@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776922736945",
+    "project_id": "neurotir423",
+    "storage_bucket": "neurotir423.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776922736945:android:176fc8080214092a9ea810",
+        "android_client_info": {
+          "package_name": "com.example.mindspace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC30RNWFNoDKvqXlDhDXGZ2yZ-iUtHmyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

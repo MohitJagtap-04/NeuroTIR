@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/customBg"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_pill"
+            android:backgroundTint="?attr/themeToggleBg"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/ic_menu_revert"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Understanding Neurodiversity"
+            android:textColor="?attr/customTextColor"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_marginBottom="24dp"
+                android:src="@drawable/ic_app_logo"
+                android:contentDescription="Neurodiversity Illustration" />
+
+            <!-- Autism Section -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/themeToggleBg"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Autism Spectrum Disorder (ASD)"
+                        android:textColor="?attr/customTextColor"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="What it is:\nA developmental disorder that affects communication and behavior. It's called a 'spectrum' because people with ASD can have a very wide range of symptoms and abilities.\n\nWhy it's caused:\nResearch suggests it's a combination of genetic and environmental factors affecting brain development.\n\nSymptoms:\n- Difficulty with social communication and interaction\n- Restricted interests and repetitive behaviors\n- Sensory sensitivities (over or under-reacting to light, sound, touch)\n\nReal-life Impact:\nSocial gatherings can feel overwhelming. Changes in routine might cause distress. Making eye contact or understanding sarcasm can be challenging.\n\nHow to 'treat':\nASD isn't something to 'cure'. Support includes speech therapy, occupational therapy, social skills training, and creating inclusive environments."
+                        android:textColor="?attr/customTextColor"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ADHD Section -->
+            <androidx.cardview.widget.CardView xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="?attr/themeToggleBg">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ADHD"
+                        android:textColor="?attr/customTextColor"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="What it is:\nAttention-Deficit/Hyperactivity Disorder (ADHD) is a neurodevelopmental disorder marked by an ongoing pattern of inattention and/or hyperactivity-impulsivity.\n\nWhy it's caused:\nStudies show genetics play a large role. Differences in brain structure and neurotransmitters (like dopamine) also contribute.\n\nSymptoms:\n- Inattention: Trouble staying focused, disorganization, forgetfulness\n- Hyperactivity: Fidgeting, excessive talking, restlessness\n- Impulsivity: Acting without thinking, interrupting others\n\nReal-life Impact:\nCompleting long tasks or schoolwork can be difficult. Staying organized at home or work is often a struggle. Emotional regulation can also be affected.\n\nHow to 'treat':\nManagement often involves behavioral therapy, medication (when appropriate), organizational coaching, and mindfulness practices."
+                        android:textColor="?attr/customTextColor"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Dyslexia Section -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/themeToggleBg"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Dyslexia"
+                        android:textColor="?attr/customTextColor"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="What it is:\nA learning disorder that involves difficulty reading due to problems identifying speech sounds and learning how they relate to letters and words (decoding).\n\nWhy it's caused:\nIt is linked to certain genes that affect how the brain processes reading and language.\n\nSymptoms:\n- Late talking or learning new words slowly\n- Difficulty spelling or recognizing words\n- Problems processing and understanding what is heard\n\nReal-life Impact:\nReading a book or menu can take much longer. Writing emails or reports may be stressful due to spelling concerns. However, many dyslexics excel in creative problem-solving.\n\nHow to 'treat':\nEarly intervention is key. Techniques include structured literacy programs (like Orton-Gillingham), using audiobooks, and using speech-to-text software."
+                        android:textColor="?attr/customTextColor"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button
+                android:id="@+id/btnContinue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp"
+                android:backgroundTint="#F06292"
+                android:padding="12dp"
+                android:text="Proceed to Assessment"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

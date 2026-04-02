@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/customBg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:paddingHorizontal="16dp">
+
+            <TextView
+                android:id="@+id/btnClose"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:text="Close"
+                android:textColor="#F44336"
+                android:textSize="16sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Settings"
+                android:textColor="?attr/customTextColor"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Profile Header -->
+                <LinearLayout
+                    android:id="@+id/rowProfile"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/customCardBg"
+                    android:elevation="2dp"
+                    android:gravity="center_vertical"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:id="@+id/ivProfile"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@android:drawable/ic_menu_gallery"
+                        android:background="@drawable/circle_shape"
+                        android:scaleType="centerCrop" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="16dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvUserName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="User Name"
+                            android:textColor="?attr/customTextColor"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvUserEmail"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="user@email.com"
+                            android:textColor="?attr/customTextColor"
+                            android:alpha="0.6"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/ic_media_next"
+                        app:tint="?attr/customTextColor" />
+                </LinearLayout>
+
+                <!-- Settings Groups -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/customCardBg"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp"
+                    android:layout_marginBottom="16dp">
+
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowAppearance" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowAppData" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowAnalytics" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/customCardBg"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp"
+                    android:layout_marginBottom="16dp">
+
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowPrivacy" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowSecurity" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/customCardBg"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp"
+                    android:layout_marginBottom="16dp">
+
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowWhatsNew" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowFAQ" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowHelp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/customCardBg"
+                    android:elevation="2dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp"
+                    android:layout_marginBottom="32dp">
+
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowFeedback" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowShare" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowRate" />
+                    <include layout="@layout/item_settings_row" android:id="@+id/rowAboutUs" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnSignOut"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="16dp"
+                    android:text="Sign Out"
+                    android:textColor="#3F51B5"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/btnDeleteAccount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="16dp"
+                    android:text="Delete Account"
+                    android:textColor="#F44336"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginBottom="32dp" />
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

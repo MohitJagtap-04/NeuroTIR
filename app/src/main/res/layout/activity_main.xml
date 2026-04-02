@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/customBg">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Top Bar -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="24dp">
+
+                <ImageButton
+                    android:id="@+id/btnMenu"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_alignParentStart="true"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="?attr/themeToggleBg"
+                    android:padding="12dp"
+                    android:scaleType="fitCenter"
+                    android:src="@android:drawable/ic_menu_sort_by_size"
+                    app:tint="?attr/themeToggleIconTint"
+                    android:contentDescription="Menu" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/btnAdmin"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_pill"
+                        android:backgroundTint="?attr/themeToggleBg"
+                        android:padding="12dp"
+                        android:scaleType="fitCenter"
+                        android:src="@android:drawable/ic_menu_info_details"
+                        app:tint="?attr/themeToggleIconTint"
+                        android:visibility="gone"
+                        android:contentDescription="Admin Panel" />
+
+                    <ImageButton
+                        android:id="@+id/btnThemeToggle"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_pill"
+                        android:backgroundTint="?attr/themeToggleBg"
+                        android:padding="12dp"
+                        android:scaleType="fitCenter"
+                        android:src="?attr/themeToggleIcon"
+                        app:tint="?attr/themeToggleIconTint"
+                        android:contentDescription="Theme Toggle" />
+
+                    <ImageButton
+                        android:id="@+id/btnSettings"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_pill"
+                        android:backgroundTint="?attr/themeToggleBg"
+                        android:padding="12dp"
+                        android:scaleType="fitCenter"
+                        android:src="@android:drawable/ic_menu_manage"
+                        app:tint="?attr/themeToggleIconTint"
+                        android:contentDescription="Settings" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Dynamic Greeting -->
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:gravity="center"
+                android:text="Welcome Back"
+                android:textColor="?attr/customTextColor"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <!-- Main Features - Larger Icons, Tighter Grid -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="false"
+                android:paddingHorizontal="4dp">
+
+                <!-- Row 1 -->
+                <include layout="@layout/item_dashboard_card"
+                    android:id="@+id/cardMusic"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_marginEnd="2dp" />
+
+                <include layout="@layout/item_dashboard_card"
+                    android:id="@+id/cardGames"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_marginStart="2dp" />
+
+                <!-- Spacing between rows -->
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:layout_columnSpan="2" />
+
+                <!-- Row 2 -->
+                <include layout="@layout/item_dashboard_card"
+                    android:id="@+id/cardChat"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_marginEnd="2dp" />
+
+                <include layout="@layout/item_dashboard_card"
+                    android:id="@+id/cardWeeklyReport"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_marginStart="2dp" />
+
+            </GridLayout>
+
+            <!-- Spacer to push footer down -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <!-- Footer Branding -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="24dp">
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_app_logo"
+                    android:contentDescription="Logo"
+                    android:layout_marginStart="0dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NeuroTIR"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/customTextColor"
+                    android:alpha="0.4"
+                    android:layout_marginStart="12dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Loading / Offline Overlay -->
+    <FrameLayout
+        android:id="@+id/loadingOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="?attr/customBg"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <ImageView
+                android:id="@+id/ivLoadingImage"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_app_loading"
+                android:contentDescription="App Loading" />
+
+            <TextView
+                android:id="@+id/tvLoadingStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Syncing your progress..."
+                android:textColor="?attr/customTextColor"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <ProgressBar
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="16dp"
+                android:indeterminateTint="#F06292" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>
